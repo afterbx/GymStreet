@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Street - Quem Somos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/logarais-removebg-preview.png" type="image/x-icon">
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="img/GYM-removebg-preview.png" alt="logo" id="logo" onclick="location.reload();">
+            <ul class="navbar-nav">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="quem-somos.html" class="nav-link active">Quem Somos</a></li>
+                <li><a href="#planos" class="nav-link">Planos</a></li>
+                <li>
+                    <button id="btnMatriculeSeNovo">Matricule-se</button>
+                    <div id="popupMatriculaNovo" class="popup-container-matriculas">
+                        <div class="popup-matriculas">
+                            <span class="fechar-matriculas" id="btnFecharMatriculaNovo">&times;</span>
+                            <h3>Matricule-se já</h3>
+                            <form id="formularioMatriculaNovo">
+                                <label for="nomeMatriculaNovo">Nome:</label>
+                                <input type="text" id="nomeMatriculaNovo" name="nomeMatriculaNovo" required placeholder="Digite seu nome">
+                                <label for="emailMatriculaNovo">E-mail:</label>
+                                <input type="email" id="emailMatriculaNovo" name="emailMatriculaNovo" required placeholder="Digite seu e-mail">
+                                <label for="telefoneMatriculaNovo">Telefone:</label>
+                                <input type="tel" id="telefoneMatriculaNovo" name="telefoneMatriculaNovo" required placeholder="Seu telefone">
+                                <button type="submit">Enviar</button>
+                            </form>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <div class="main-container">
+        <h1 class="main-title">Nossa História</h1>
+        <div class="card-container">
+            <div class="card-item">
+                <h2 class="card-titles">Nascemos Para Mudar</h2>
+                <p class="card-description">A Gym Street surgiu em 2025 da união de 4 jovens visionários insatisfeitos com as práticas abusivas das redes tradicionais de academias.</p>
+            </div>
+            
+            <div class="card-item">
+                <h2 class="card-titles">Missão</h2>
+                <p class="card-description">Democratizar o acesso à saúde de qualidade combatendo os monopólios do setor, com mensalidades justas e contratos transparentes.</p>
+            </div>
+    
+            <div class="card-item">
+                <h2 class="card-titles">Visão</h2>
+                <p class="card-description">Ser referência nacional em inovação fitness até 2028, levando nosso conceito para 10 estados brasileiros.</p>
+            </div>
+    
+            <!-- Novo Card Adicionado -->
+            <div class="card-item">
+                <h2 class="card-titles">Valores</h2>
+                <p class="card-description">Transparência, inclusão e inovação. Acreditamos em fitness democrático, sem cláusulas abusivas ou taxas escondidas.</p>
+            </div>
+        </div>
+    </div>
+    <section id="precoini">
+        <h1>Nossa Equipe</h1>
+        <p>Conheça os mentores por trás da revolução fitness da Gym Street</p>
+    </section>
+
+    <div id="precos-cards">
+        <div class="preco-card">
+            <div class="preco-card-image">
+                <img src="img/joao-vitor.jpg" alt="João Vitor F.">
+            </div>
+            <p class="preco-card-title">João Vitor F.</p>
+            <p class="preco-card-body">
+                CEO & Fundador<br>
+                Formado em Administração com MBA em Gestão Esportiva
+            </p>
+        </div>
+
+        <div class="preco-card">
+            <div class="preco-card-image">
+                <img src="img/joao-s.jpg" alt="João S.">
+            </div>
+            <p class="preco-card-title">João S.</p>
+            <p class="preco-card-body">
+                COO & Co-Fundador<br>
+                Especialista em operações de grande escala
+            </p>
+        </div>
+
+        <div class="preco-card">
+            <div class="preco-card-image">
+                <img src="img/kevyn.jpg" alt="Kevyn">
+            </div>
+            <p class="preco-card-title">Kevyn</p>
+            <p class="preco-card-body">
+                CTO & Co-Fundador<br>
+                Responsável pela tecnologia e inovação digital
+            </p>
+        </div>
+
+        <div class="preco-card">
+            <div class="preco-card-image">
+                <img src="img/anna.jpg" alt="Anna">
+            </div>
+            <p class="preco-card-title">Anna</p>
+            <p class="preco-card-body">
+                CMO & Co-Fundadora<br>
+                Expert em marketing e experiência do cliente
+            </p>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <h1 class="main-title">Por Que Escolher a Gym Street?</h1>
+        <div class="card-container">
+            <div class="card-item">
+                <h2 class="card-titles">🔄 Sem Taxas Ocultas</h2>
+                <p class="card-description">Transparência total nos contratos sem taxas de cancelamento abusivas</p>
+            </div>
+            
+            <div class="card-item">
+                <h2 class="card-titles">🏋️ Equipamentos Top</h2>
+                <p class="card-description">Máquinas importadas com manutenção diária e atualização semestral</p>
+            </div>
+    
+            <div class="card-item">
+                <h2 class="card-titles">👥 Comunidade Ativa</h2>
+                <p class="card-description">Eventos semanais e grupos de apoio para manter sua motivação</p>
+            </div>
+    
+            <div class="card-item">
+                <h2 class="card-titles">⏰ Flexibilidade Total</h2>
+                <p class="card-description">Acesso 24/7 em unidades selecionadas e planos que se adaptam à sua rotina</p>
+            </div>
+    
+            <div class="card-item">
+                <h2 class="card-titles">🍎 Apoio Nutricional</h2>
+                <p class="card-description">Consultas gratuitas com nutricionistas especializados em performance esportiva</p>
+            </div>
+    
+            <!-- Novo 6º card -->
+            <div class="card-item">
+                <h2 class="card-titles">🏅 Treinadores Especializados</h2>
+                <p class="card-description">Equipe de educadores físicos com certificação internacional para orientação personalizada</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="img/GYM_STREET_logo_original-removebg-preview.png" alt="Logo Gym Street">
+            </div>
+            <p id="txtfooter">Transformando vidas através do movimento!</p>
+            <div class="footer-contact">
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72 12.05 12.05 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.05 12.05 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>31 4002-8922</span>
+                </div>
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2" ry="2"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    <span>contato.GymStreet.com</span>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="#"><img src="img/face logo.png" alt="Facebook"></a>
+                <a href="#"><img src="img/xlogo.png" alt="Twitter"></a>
+                <a href="#"><img src="img/download (1).png" alt="Instagram"></a>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

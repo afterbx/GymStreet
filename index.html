@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Street</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/logarais-removebg-preview.png" type="image/x-icon">
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        
+</head>
+<body>
+    <header>
+        <nav>
+          <img src="img/GYM-removebg-preview.png" alt="logo" id="logo" onclick="location.reload();">
+      
+          <!-- Botão do menu mobile (hamburger) -->
+          <button class="menu-toggle" id="mobile-menu-toggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+      
+          <!-- Menu de Navegação -->
+          <ul class="navbar-nav" id="navbar">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="#cardhorarios" class="nav-link">Horários</a></li>
+            <li><a href="#precoini" class="nav-link">Planos</a></li>
+            <li><a href="#calcu" class="nav-link">IMC</a></li>
+            <li>
+              <button id="btnMatriculeSeNovo">Matricule-se</button>
+              <!-- Modal de Matrícula (mantido) -->
+              <div id="popupMatriculaNovo" class="popup-container-matriculas">
+                <div class="popup-matriculas">
+                  <span class="fechar-matriculas" id="btnFecharMatriculaNovo">&times;</span>
+                  <h3>Matricule-se já</h3>
+                  <form id="formularioMatriculaNovo">
+                    <label for="nomeMatriculaNovo">Nome:</label>
+                    <input type="text" id="nomeMatriculaNovo" name="nomeMatriculaNovo" required placeholder="Digite seu nome">
+                    <label for="emailMatriculaNovo">E-mail:</label>
+                    <input type="email" id="emailMatriculaNovo" name="emailMatriculaNovo" required placeholder="Digite seu e-mail">
+                    <label for="telefoneMatriculaNovo">Telefone:</label>
+                    <input type="tel" id="telefoneMatriculaNovo" name="telefoneMatriculaNovo" required placeholder="Seu telefone">
+                    <button type="submit">Enviar</button>
+                  </form>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      
+<!-- Inicio carrousel -->
+
+<section class="imagens-centro">
+    <img src="img/musculos diliças-2C.jpg" alt="cara musculoso">
+    <h2>Venha fazer parte da <strong>MAIOR</strong> e <STRONG>MELHOR</STRONG> academia de BH</h2>
+  </section>
+  <!-- Fim carrousel -->
+
+  <!-- Inicio CARD -->
+       
+        
+        <section id="cardarais">
+          
+          <div class="card" id="cardhorarios">
+            <div class="card-image"><img src="img/gym scret hall.jpg" alt="cardhorarios"></div>
+            <p class="card-title">Horários</p>
+            <p class="card-body">
+              Domingo: 08 às 17 horas. <br> Segunda à Quinta-Feira 05 às 23 horas. <br>
+              Sexta- Feira: 05 às 17 horas. <br>
+              Sábado: Fechado.
+              <br> <br>
+              Diversos Horários sempre priorizando o bem-estar dos clientes e colaboradores. Isso é <strong>Gym Street</strong>
+            </p>
+          </div>
+        
+          <div class="card" id="cardizin">
+            <div class="card-image"><img src="img/anuncie-real.jpg" alt=""></div>
+            <p class="card-title">Seja nosso parceiro</p>
+            <p class="card-body">
+              Anuncie na <strong>Gym Street!</strong> Divulgue seu produto ou serviço em totens, TVs, rádio interna, telões de LED externos e camisas com marketing compartilhado. Junte-se a nós e destaque sua marca!
+            </p>
+            <br> <br>
+            <!-- botao form -->
+             <!-- Botão para abrir o pop-up -->
+    <button id="btnAbrir">Conheça as condições</button>
+
+    <!-- Pop-up -->
+    <div id="popup" class="popup-container">
+        <div class="popup">
+          <span class="fechar" id="btnFechar">&times;</span>
+          <h3>Preencha o Formulário</h3>
+          <form id="formulario">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required placeholder="Nome da empresa">
+      
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required placeholder="E-mail">
+      
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Digite sua mensagem..."></textarea>
+      
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+
+          </div>
+        
+          <div class="card">
+            <div class="card-image"><img src="img/anunice2.jpg" alt=""></div>
+            <p class="card-title">Academia especializada</p>
+            <p class="card-body">
+                Na <strong>Gym Street</strong>, contamos com os melhores equipamentos da atualidade. Nada de equipamentos antigos ou enferrujados. Todos os nossos aparelhos passam por manutenções periódicas e trocas constantes. Venha para o novo, venha para a <strong>Gym Street!</strong>.
+            </p>
+            
+          </div>
+        </section>
+
+
+      <!-- Botão Matricule-se -->
+<button id="btnMatriculeSe">Matricule-se</button>
+
+<!-- Pop-up -->
+<div id="popupMatricula" class="popup-container-matricula">
+    <div class="popup-matricula">
+        <span class="fechar-matricula" id="btnFecharMatricula">&times;</span>
+        <h3>Matricule-se já</h3>
+        
+        <form id="formularioMatricula">
+            <label for="nomeMatricula">Nome:</label>
+            <input type="text" id="nomeMatricula" name="nomeMatricula" required placeholder="Digite seu nome">
+            
+            <label for="emailMatricula">E-mail:</label>
+            <input type="email" id="emailMatricula" name="emailMatricula" required placeholder="Digite seu e-mail">
+            
+            <label for="telefoneMatricula">Telefone:</label>
+            <input type="tel" id="telefoneMatricula" name="telefoneMatricula" required placeholder="Seu telefone">
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</div>
+<!-- fim card -->
+
+
+
+
+  <!-- inicio modalidades -->
+  <div class="main-container">
+    <div class="card-container">
+        <div class="card-item card-item-1">
+            <h2 class="card-titles">+ de 10 modalidades</h2>
+            <p class="card-description">São mais de 10 modalidades, uma certa para você e suas necessidades. E o melhor, todas estão a sua disposição.</p>
+        </div>
+        <div class="card-item card-item-2">
+            <h2 class="card-titles">Natação</h2>
+            <p class="card-description">Exercícios dentro da água trazem diversos benefícios para o corpo e a Gym Street não poderia deixar você sem!</p>
+        </div>
+        <div class="card-item card-item-3">
+            <h2 class="card-titles">Para todas as idades</h2>
+            <p class="card-description"> A Gym Street é para todos, independente da idade. Contamos com aulas especializadas, desde o bebê até o vovô. Venha ser Gym Street.</p>
+        </div>
+        <div class="card-item card-item-4">
+            <h2 class="card-titles">Equipamentos Novos</h2>
+            <p class="card-description">Na Gym Street você tem equipamentos novos, que recebem manutenção regular e com trocas periódicas.</p>
+        </div>
+        <div class="card-item card-item-5">
+            <h2 class="card-titles">Artes Marciais</h2>
+            <p class="card-description">Um verdadeiro sucesso entre homens e mulheres, as artes marciais fazem presença em nossas unidades!</p>
+        </div>
+        <div class="card-item card-item-6">
+            <h2 class="card-titles">Personal Trainer</h2>
+            <p class="card-description">Pra se chegar ao seu objetivo começa pelo básico. E para dar um <i>UP</i> no seu treino, contamos com uma equipe competente e pronta pra te ajudar.</p>
+        </div>
+    </div>
+</div>
+
+    <!-- Botão Matricule-se -->
+<button id="btnMatriculeSe">Matricule-se</button>
+
+<!-- Pop-up -->
+<div id="popupMatricula" class="popup-container-matricula">
+    <div class="popup-matricula">
+        <span class="fechar-matricula" id="btnFecharMatricula">&times;</span>
+        <h3>Matricule-se já</h3>
+        
+        <form id="formularioMatricula">
+            <label for="nomeMatricula">Nome:</label>
+            <input type="text" id="nomeMatricula" name="nomeMatricula" required placeholder="Digite seu nome">
+            
+            <label for="emailMatricula">E-mail:</label>
+            <input type="email" id="emailMatricula" name="emailMatricula" required placeholder="Digite seu e-mail">
+            
+            <label for="telefoneMatricula">Telefone:</label>
+            <input type="tel" id="telefoneMatricula" name="telefoneMatricula" required placeholder="Seu telefone">
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</div>
+  
+  <!-- fim modalidades -->
+
+  <!-- Inicio Preços -->
+  <div id="precoini">
+    <h1>Nossos preços</h1>
+    <p>Aqui na <strong>Gym Street</strong> temos planos variados que cabem em todos bolsos, e com toda certeza um cabe no seu!</p>
+</div>
+
+<section id="precos-cards">
+    <div class="preco-card">
+        <div class="preco-card-image">
+            <img src="img/gympersonal.jpg" alt="Plano Básico">
+        </div>
+        <p class="preco-card-title">Plano Básico</p>
+        <p class="preco-card-body">
+            Nosso plano básico da oferece aulas de musculação, com a ajuda de nossos profissionais, contendo uma ficha técnica especializada para o seu nível, sendo totalmente personalizável. <br> <br>
+            PREÇO: R$ 69,99
+        </p>
+        <br><br>
+        <button class="btnAbrir">Quero ser Basic</button>
+    </div>
+
+    <div class="preco-card">
+        <div class="preco-card-image">
+            <img src="img/artes marciais.jpg" alt="Plano Intermediário">
+        </div>
+        <p class="preco-card-title">Plano Intermedium</p>
+        <p class="preco-card-body">
+            Nosso plano intermedium  oferece aulas de musculação, contendo consultas de avaliação físicas de graça com o nosso personal trainer e uma aula de artes marciais por semana. <br> <br>
+            PREÇO: R$ 99,99
+        </p>
+        <br><br>
+        <button class="btnAbrir">Quero ser Intermedium</button>
+    </div>
+
+    <div class="preco-card">
+        <div class="preco-card-image">
+            <img src="img/area natação.jpg" alt="Plano Premium">
+        </div>
+        <p class="preco-card-title">Plano Premium</p>
+        <p class="preco-card-body">
+            Nosso plano premium da oferece aulas de musculação, consultas ilimitadas durante todo o mês, aulas de natação no nosso espaço <i>show hall</i>, e aulas de artes marciais inclusas ilimitadas durante os dias. <br> <br>
+            PREÇO: R$ 119,99
+        </p>
+        <br><br>
+        <button class="btnAbrir">Quero ser Premium</button>
+    </div>
+</section>
+<p id="disclamer">*Os planos e valores podem ser alterados a qualquer momento.</p>
+  <!-- Fim preços -->
+
+  <!-- Inicio localização -->
+  <div id="precoini">
+    <h1>Localização</h1>
+    <p id="txtloc">Na <strong>Gym Street</strong>, prezamos pelo seu bem-estar, oferecendo a melhor localização, fácil acesso e um atendimento ágil. <br> Venha fazer parte da academia que mais completa em BH!</p>
+</div>
+
+<section id="iframo">
+    <div class="iframe-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1875.5626406034048!2d-43.94101090160526!3d-19.919124799999988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa699fb595bab33%3A0xca642ca01121d880!2sPra%C3%A7a%20Sete%20de%20Setembro!5e0!3m2!1spt-BR!2sbr!4v1738884980101!5m2!1spt-BR!2sbr" 
+            width="600" height="450" allowfullscreen="" loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+
+  <!-- Fim localização -->
+   
+
+<!-- INi Calculadora Imc -->
+<div id="precoini">
+    <h1>Avalie sua saúde</h1>
+    <p id="txtloc">Ei! Antes de começarmos de fato, que tal saber como está a sua saúde? <br> Aqui na <strong>Gym Street</strong>, fornecemos alguns dados para que você tenha uma base de como anda o seu bem-estar.</p>
+    <div class="container" id="calcu">
+        <div class="imc-container">
+            <h2>Calculadora de IMC</h2>
+            <label for="peso">Peso (kg):</label>
+            <input type="number" id="peso" placeholder="Ex: 70">
+            <label for="altura">Altura (m):</label>
+            <input type="number" id="altura" placeholder="Ex: 1.75">
+            <button id="btnCalcularIMC">Calcular</button>
+            <p id="resultado"></p>
+        </div>
+    </div>
+
+
+<!-- Fim Calculadora Imc -->
+
+<!-- Depoimentos -->
+<div class="testimonial-container">
+    <h2 class="testimonial-title">O que nossos alunos dizem</h2>
+    
+    <div class="testimonial-carousel">
+        <div class="testimonial-slide active">
+            
+            <div class="client-rating">★★★★★</div>
+            <p class="client-text">"Melhor academia da região! Equipamentos modernos e instrutores super qualificados. Alcancei meus objetivos em poucos meses!"</p>
+            <p class="client-name">Léo Coelho</p>
+            <p class="client-role">Aluno há 2 anos</p>
+        </div>
+
+        <div class="testimonial-slide">
+            
+            <div class="client-rating">★★★★☆</div>
+            <p class="client-text">"Ambiente motivador e excelente estrutura. Só não dei 5 estrelas porque às vezes fica muito cheio no horário de pico."</p>
+            <p class="client-name">Barbara Almeida</p>
+            <p class="client-role">Aluna há 1 ano</p>
+        </div>
+
+        <div class="testimonial-slide">
+            
+            <div class="client-rating">★★★★★</div>
+            <p class="client-text">"Atendimento excepcional! Fizeram um plano de treino personalizado que se adaptou perfeitamente à minha rotina."</p>
+            <p class="client-name">Enzo Martins</p>
+            <p class="client-role">Aluno há 6 meses</p>
+        </div>
+
+        <a class="prev" onclick="changeSlide(-1)">❮</a>
+        <a class="next" onclick="changeSlide(1)">❯</a>
+    </div>
+
+    <div class="dots">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+</div>
+
+<!-- depoimentos -->
+
+
+<!-- Rodapé -->
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-logo">
+            <img src="img/GYM_STREET_logo_original-removebg-preview.png" alt="Logo Gym Street">
+        </div>
+        <p id="txtfooter">Transformando vidas através do movimento!</p>
+        <div class="footer-contact">
+            <!-- Quem Somos movido para cá -->
+            <div class="quem-somos-link">
+                <a href="quemsomos.html" class="btn-quemsomos" target="_blank">Quem Somos</a>
+            </div>
+            
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72 12.05 12.05 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.05 12.05 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>31 4002-8922</span>
+            </div>
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" ry="2"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <span>contato@GymStreet.com</span>
+            </div>
+        </div>
+        </div>
+        <div class="footer-social">
+            <a href="#"><img src="img/face logo.png" alt="Facebook"></a>
+            <a href="#"><img src="img/xlogo.png" alt="Twitter"></a>
+            <a href="#"><img src="img/download (1).png" alt="Instagram"></a>
+        </div>
+    </div>
+</footer>
+
+<!-- fim rodapé -->
+    <script src="script.js"></script>
+</body>
+</html>
